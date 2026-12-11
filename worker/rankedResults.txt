@@ -1,0 +1,6 @@
+Bot              Wins
+---              ----
+MCTS              153
+Random            147
+juba              103
+Brutal             92

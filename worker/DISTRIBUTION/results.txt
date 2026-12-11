@@ -1,0 +1,3336 @@
+Le challenge de 50 parties entre MCTS et Brutal commence. 
+
+Partie n°1 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°2 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°3 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°4 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°5 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°6 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°7 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°8 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°9 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°10 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°11 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°12 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°13 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°14 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°15 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°16 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°17 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°18 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°19 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°20 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°21 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°22 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°23 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°24 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+
+Partie n°25 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°26 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°27 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°28 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°29 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°30 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°31 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°32 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°33 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°34 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°35 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°36 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+
+Partie n°37 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°38 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°39 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°40 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°41 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°42 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°43 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°44 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+
+Partie n°45 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°46 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°47 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°48 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+
+Partie n°49 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°50 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+FIN DU CHALLENGE
+	MCTS gagne 34
+	Brutal gagne 16
+Le challenge de 50 parties entre MCTS et juba commence. 
+
+Partie n°1 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°2 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°3 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°4 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°5 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°6 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°7 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°8 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°9 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°10 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°11 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°12 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°13 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°14 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°15 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°16 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°17 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°18 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°19 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°20 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°21 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°22 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+
+Partie n°23 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°24 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°25 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°26 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°27 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°28 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°29 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°30 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°31 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°32 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°33 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°34 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°35 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°36 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°37 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°38 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°39 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°40 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°41 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°42 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+
+Partie n°43 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°44 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°45 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°46 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°47 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°48 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°49 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°50 : B2
+M3
+B3
+
+Victoire en 2 tours.
+FIN DU CHALLENGE
+	MCTS gagne 33
+	juba gagne 17
+Le challenge de 50 parties entre MCTS et Random commence. 
+
+Partie n°1 : M2
+R1
+M1
+R2
+
+Défaite en 3 tours.
+
+Partie n°2 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°3 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°4 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°5 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°6 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°7 : M2
+R1
+M1
+R1
+
+Défaite en 3 tours.
+
+Partie n°8 : R2
+M3
+R1
+
+Victoire en 2 tours.
+
+Partie n°9 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°10 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°11 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°12 : R1
+M3
+R1
+
+Partie nulle
+
+Partie n°13 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°14 : R1
+M3
+R1
+
+Partie nulle
+
+Partie n°15 : M2
+R1
+M1
+R1
+
+Défaite en 3 tours.
+
+Partie n°16 : R2
+M3
+R1
+
+Victoire en 2 tours.
+
+Partie n°17 : M2
+R1
+M1
+R2
+
+Défaite en 3 tours.
+
+Partie n°18 : R1
+M3
+R3
+
+Partie nulle
+
+Partie n°19 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°20 : R1
+M3
+R2
+M1
+
+Partie nulle
+
+Partie n°21 : M2
+R1
+M1
+R1
+
+Défaite en 3 tours.
+
+Partie n°22 : R1
+M3
+R3
+
+Partie nulle
+
+Partie n°23 : M2
+R1
+M1
+R3
+
+Victoire en 3 tours.
+
+Partie n°24 : R1
+M3
+R1
+
+Partie nulle
+
+Partie n°25 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°26 : R1
+M3
+R2
+M1
+
+Partie nulle
+
+Partie n°27 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°28 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°29 : M2
+R1
+M1
+R3
+
+Victoire en 3 tours.
+
+Partie n°30 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°31 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°32 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°33 : M2
+R1
+M1
+R3
+
+Victoire en 3 tours.
+
+Partie n°34 : R1
+M3
+R1
+
+Partie nulle
+
+Partie n°35 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°36 : R1
+M3
+R2
+M1
+
+Partie nulle
+
+Partie n°37 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°38 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°39 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°40 : R1
+M3
+R3
+
+Partie nulle
+
+Partie n°41 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°42 : R1
+M3
+R3
+
+Partie nulle
+
+Partie n°43 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°44 : R2
+M3
+R1
+
+Victoire en 2 tours.
+
+Partie n°45 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°46 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°47 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°48 : R1
+M3
+R3
+
+Partie nulle
+
+Partie n°49 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°50 : R1
+M3
+R1
+
+Partie nulle
+FIN DU CHALLENGE
+	MCTS gagne 12
+	Random gagne 17
+Le challenge de 50 parties entre Brutal et MCTS commence. 
+
+Partie n°1 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°2 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°3 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°4 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°5 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°6 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°7 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°8 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°9 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°10 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°11 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°12 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°13 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°14 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°15 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°16 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°17 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°18 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°19 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°20 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°21 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°22 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°23 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°24 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°25 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°26 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°27 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+
+Partie n°28 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°29 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°30 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°31 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°32 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°33 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°34 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°35 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°36 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°37 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°38 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°39 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°40 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°41 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+
+Partie n°42 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°43 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°44 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°45 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°46 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°47 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°48 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°49 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°50 : M2
+B3
+M1
+
+Victoire en 2 tours.
+FIN DU CHALLENGE
+	Brutal gagne 16
+	MCTS gagne 34
+Le challenge de 50 parties entre Brutal et juba commence. 
+
+Partie n°1 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°2 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°3 : juba (2) gagne ! Nombre de tours : 1
+
+Partie n°4 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°5 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°6 : Brutal (2) gagne ! Nombre de tours : 1
+
+Partie n°7 : juba (2) gagne ! Nombre de tours : 1
+
+Partie n°8 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°9 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°10 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°11 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°12 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°13 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°14 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°15 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°16 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°17 : B2
+B3
+juba (2) gagne ! Nombre de tours : 3
+
+Partie n°18 : B2
+B3
+Brutal (2) gagne ! Nombre de tours : 3
+
+Partie n°19 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°20 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°21 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°22 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°23 : B2
+B3
+juba (2) gagne ! Nombre de tours : 3
+
+Partie n°24 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°25 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°26 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°27 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°28 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°29 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°30 : B2
+juba (1) gagne ! Nombre de tours : 2
+
+Partie n°31 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°32 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°33 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°34 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°35 : B2
+Brutal (1) gagne ! Nombre de tours : 2
+
+Partie n°36 : Brutal (2) gagne ! Nombre de tours : 1
+
+Partie n°37 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°38 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°39 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°40 : B2
+B3
+Brutal (2) gagne ! Nombre de tours : 3
+
+Partie n°41 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°42 : B2
+juba (1) gagne ! Nombre de tours : 2
+
+Partie n°43 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°44 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°45 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°46 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°47 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°48 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°49 : juba (2) gagne ! Nombre de tours : 1
+
+Partie n°50 : B2
+B3
+B3
+
+Victoire en 2 tours.
+FIN DU CHALLENGE
+	Brutal gagne 24
+	juba gagne 26
+Le challenge de 50 parties entre Brutal et Random commence. 
+
+Partie n°1 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°2 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°3 : B2
+R1
+Random (2) gagne ! Nombre de tours : 3
+
+Partie n°4 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°5 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°6 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°7 : B2
+R1
+Random (2) gagne ! Nombre de tours : 3
+
+Partie n°8 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°9 : B2
+R2
+Random (2) gagne ! Nombre de tours : 3
+
+Partie n°10 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°11 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°12 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°13 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°14 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°15 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°16 : R1
+Random (1) gagne ! Nombre de tours : 2
+
+Partie n°17 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°18 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°19 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°20 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°21 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°22 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°23 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°24 : R1
+B3
+R3
+
+Partie nulle
+
+Partie n°25 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°26 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°27 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°28 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°29 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°30 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°31 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°32 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°33 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°34 : R1
+Random (1) gagne ! Nombre de tours : 2
+
+Partie n°35 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°36 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°37 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°38 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°39 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°40 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°41 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°42 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°43 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°44 : R1
+B3
+R3
+
+Partie nulle
+
+Partie n°45 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°46 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°47 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°48 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°49 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°50 : R1
+Random (1) gagne ! Nombre de tours : 2
+FIN DU CHALLENGE
+	Brutal gagne 5
+	Random gagne 32
+Le challenge de 50 parties entre juba et MCTS commence. 
+
+Partie n°1 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°2 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°3 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°4 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°5 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°6 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°7 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°8 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°9 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°10 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°11 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°12 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°13 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°14 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°15 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+
+Partie n°16 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°17 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°18 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°19 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°20 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°21 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°22 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°23 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+
+Partie n°24 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°25 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°26 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°27 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°28 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°29 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°30 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°31 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°32 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°33 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°34 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°35 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°36 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°37 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°38 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°39 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°40 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°41 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°42 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°43 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°44 : M2
+MCTS (1) gagne ! Nombre de tours : 2
+
+Partie n°45 : MCTS (2) gagne ! Nombre de tours : 1
+
+Partie n°46 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°47 : B2
+M3
+B3
+
+Victoire en 2 tours.
+
+Partie n°48 : M2
+B3
+M1
+
+Victoire en 2 tours.
+
+Partie n°49 : B2
+M3
+MCTS (2) gagne ! Nombre de tours : 3
+
+Partie n°50 : M2
+B3
+M1
+
+Victoire en 2 tours.
+FIN DU CHALLENGE
+	juba gagne 18
+	MCTS gagne 32
+Le challenge de 50 parties entre juba et Brutal commence. 
+
+Partie n°1 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°2 : B2
+Brutal (1) gagne ! Nombre de tours : 2
+
+Partie n°3 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°4 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°5 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°6 : B2
+B3
+juba (2) gagne ! Nombre de tours : 3
+
+Partie n°7 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°8 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°9 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°10 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°11 : B2
+B3
+Brutal (2) gagne ! Nombre de tours : 3
+
+Partie n°12 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°13 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°14 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°15 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°16 : juba (2) gagne ! Nombre de tours : 1
+
+Partie n°17 : B2
+juba (1) gagne ! Nombre de tours : 2
+
+Partie n°18 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°19 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°20 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°21 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°22 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°23 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°24 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°25 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°26 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°27 : B2
+juba (1) gagne ! Nombre de tours : 2
+
+Partie n°28 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°29 : B2
+B3
+Brutal (2) gagne ! Nombre de tours : 3
+
+Partie n°30 : juba (2) gagne ! Nombre de tours : 1
+
+Partie n°31 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°32 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°33 : Brutal (2) gagne ! Nombre de tours : 1
+
+Partie n°34 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°35 : B2
+juba (1) gagne ! Nombre de tours : 2
+
+Partie n°36 : B2
+B3
+juba (2) gagne ! Nombre de tours : 3
+
+Partie n°37 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°38 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°39 : Brutal (2) gagne ! Nombre de tours : 1
+
+Partie n°40 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°41 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°42 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°43 : B2
+juba (1) gagne ! Nombre de tours : 2
+
+Partie n°44 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°45 : Brutal (2) gagne ! Nombre de tours : 1
+
+Partie n°46 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°47 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°48 : B2
+B3
+B3
+
+Victoire en 2 tours.
+
+Partie n°49 : B2
+juba (1) gagne ! Nombre de tours : 2
+
+Partie n°50 : juba (2) gagne ! Nombre de tours : 1
+FIN DU CHALLENGE
+	juba gagne 25
+	Brutal gagne 25
+Le challenge de 50 parties entre juba et Random commence. 
+
+Partie n°1 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°2 : R1
+B3
+R3
+
+Partie nulle
+
+Partie n°3 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°4 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°5 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°6 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°7 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°8 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°9 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°10 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°11 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°12 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°13 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°14 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°15 : B2
+R3
+Random (2) gagne ! Nombre de tours : 3
+
+Partie n°16 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°17 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°18 : R1
+B3
+R3
+
+Partie nulle
+
+Partie n°19 : B2
+R2
+Random (2) gagne ! Nombre de tours : 3
+
+Partie n°20 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°21 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°22 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°23 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°24 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°25 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°26 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°27 : B2
+R3
+Random (2) gagne ! Nombre de tours : 3
+
+Partie n°28 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°29 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°30 : R2
+Random (1) gagne ! Nombre de tours : 2
+
+Partie n°31 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°32 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°33 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°34 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°35 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°36 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°37 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°38 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°39 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°40 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°41 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°42 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°43 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°44 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°45 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°46 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°47 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°48 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°49 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°50 : R1
+B3
+R1
+
+Partie nulle
+FIN DU CHALLENGE
+	juba gagne 9
+	Random gagne 27
+Le challenge de 50 parties entre Random et MCTS commence. 
+
+Partie n°1 : R2
+M3
+R1
+
+Victoire en 2 tours.
+
+Partie n°2 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°3 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°4 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°5 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°6 : M2
+R1
+M1
+R2
+
+Défaite en 3 tours.
+
+Partie n°7 : R1
+M3
+R1
+
+Partie nulle
+
+Partie n°8 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°9 : R1
+M3
+R1
+
+Partie nulle
+
+Partie n°10 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°11 : R1
+M3
+R2
+M1
+
+Partie nulle
+
+Partie n°12 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°13 : R1
+M3
+R1
+
+Partie nulle
+
+Partie n°14 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°15 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°16 : M2
+R1
+M1
+R3
+
+Victoire en 3 tours.
+
+Partie n°17 : R1
+M3
+R1
+
+Partie nulle
+
+Partie n°18 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°19 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°20 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°21 : R1
+M3
+R1
+
+Partie nulle
+
+Partie n°22 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°23 : R1
+M3
+R3
+
+Partie nulle
+
+Partie n°24 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°25 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°26 : M2
+R1
+M1
+R1
+
+Défaite en 3 tours.
+
+Partie n°27 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°28 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°29 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°30 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°31 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°32 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°33 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°34 : M2
+R1
+M1
+R1
+
+Défaite en 3 tours.
+
+Partie n°35 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°36 : M2
+R1
+M1
+R1
+
+Défaite en 3 tours.
+
+Partie n°37 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°38 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°39 : R2
+M3
+R2
+
+Victoire en 2 tours.
+
+Partie n°40 : M2
+R1
+M1
+R2
+
+Défaite en 3 tours.
+
+Partie n°41 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°42 : M2
+R1
+M1
+R3
+
+Victoire en 3 tours.
+
+Partie n°43 : R1
+M3
+R2
+M1
+
+Partie nulle
+
+Partie n°44 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°45 : R1
+M3
+R1
+
+Partie nulle
+
+Partie n°46 : M2
+R3
+M1
+
+Victoire en 2 tours.
+
+Partie n°47 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°48 : M2
+R2
+M1
+
+Partie nulle
+
+Partie n°49 : R2
+M3
+R3
+
+Victoire en 2 tours.
+
+Partie n°50 : M2
+R2
+M1
+
+Partie nulle
+FIN DU CHALLENGE
+	Random gagne 21
+	MCTS gagne 8
+Le challenge de 50 parties entre Random et Brutal commence. 
+
+Partie n°1 : R1
+B3
+R3
+
+Partie nulle
+
+Partie n°2 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°3 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°4 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°5 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°6 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°7 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°8 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°9 : R2
+Random (1) gagne ! Nombre de tours : 2
+
+Partie n°10 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°11 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°12 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°13 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°14 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°15 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°16 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°17 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°18 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°19 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°20 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°21 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°22 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°23 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°24 : B2
+R3
+Random (2) gagne ! Nombre de tours : 3
+
+Partie n°25 : R1
+B3
+R3
+
+Partie nulle
+
+Partie n°26 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°27 : R1
+B3
+R3
+
+Partie nulle
+
+Partie n°28 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°29 : R1
+B3
+R3
+
+Partie nulle
+
+Partie n°30 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°31 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°32 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°33 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°34 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°35 : R1
+B3
+R3
+
+Partie nulle
+
+Partie n°36 : B2
+R1
+Random (2) gagne ! Nombre de tours : 3
+
+Partie n°37 : R1
+B3
+R3
+
+Partie nulle
+
+Partie n°38 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°39 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°40 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°41 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°42 : B2
+R2
+Random (2) gagne ! Nombre de tours : 3
+
+Partie n°43 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°44 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°45 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°46 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°47 : R2
+Random (1) gagne ! Nombre de tours : 2
+
+Partie n°48 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°49 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°50 : B2
+R2
+B3
+
+Partie nulle
+FIN DU CHALLENGE
+	Random gagne 20
+	Brutal gagne 6
+Le challenge de 50 parties entre Random et juba commence. 
+
+Partie n°1 : R1
+Random (1) gagne ! Nombre de tours : 2
+
+Partie n°2 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°3 : R1
+Random (1) gagne ! Nombre de tours : 2
+
+Partie n°4 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°5 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°6 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°7 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°8 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°9 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°10 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°11 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°12 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°13 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°14 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°15 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°16 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°17 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°18 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°19 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°20 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°21 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°22 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°23 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°24 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°25 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°26 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°27 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°28 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°29 : R2
+Random (1) gagne ! Nombre de tours : 2
+
+Partie n°30 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°31 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°32 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°33 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°34 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°35 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°36 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°37 : R1
+B3
+R2
+B3
+
+Partie nulle
+
+Partie n°38 : B2
+R1
+B3
+
+Défaite en 2 tours.
+
+Partie n°39 : R2
+B3
+R1
+
+Victoire en 2 tours.
+
+Partie n°40 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°41 : R1
+B3
+R1
+
+Partie nulle
+
+Partie n°42 : Random (2) gagne ! Nombre de tours : 1
+
+Partie n°43 : R2
+B3
+R3
+
+Victoire en 2 tours.
+
+Partie n°44 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°45 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°46 : B2
+R3
+B3
+
+Victoire en 2 tours.
+
+Partie n°47 : R2
+B3
+R2
+
+Victoire en 2 tours.
+
+Partie n°48 : B2
+R2
+B3
+
+Partie nulle
+
+Partie n°49 : R1
+B3
+R3
+
+Partie nulle
+
+Partie n°50 : B2
+R3
+B3
+
+Victoire en 2 tours.
+FIN DU CHALLENGE
+	Random gagne 30
+	juba gagne 8
